@@ -1,0 +1,11 @@
+{
+  "name": "tc2_regex",
+  "version": "1.0.0",
+  "description": "Estudo comparativo de expressões regulares em Python e JavaScript",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Pedro Souza",
+  "license": "MIT"
+}
